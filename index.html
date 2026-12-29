@@ -1,24 +1,62 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Space | Scroll up</title>
-<meta name="description" content="Start on the ground and scroll up, past planes, balloons and the Moon, all the way to Saturn.">
-<link rel="icon" href="img/icon.webp">
-<link rel="preload" href="fonts/head.woff2" as="font" type="font/woff2" crossorigin>
+<script>document.documentElement.classList.add("js")</script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Space | The long way up</title>
+<meta name="description" content="A space travel page where a rocket flies from Earth to the ringed planet as you scroll, with trips to choose.">
+<link rel="icon" href="img/rocket.webp">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<header><a href="#ground" class="brand">Space</a><p class="alt"><b id="alt">0 km</b><span class="sr">above the ground</span></p>
-<fieldset id="how"><legend class="sr">How would you travel?</legend><label><input type="radio" name="v" value="5"><span>Walk</span></label><label><input type="radio" name="v" value="100" checked><span>Car</span></label><label><input type="radio" name="v" value="900"><span>Plane</span></label></fieldset></header>
-<div class="stars" aria-hidden="true"></div>
-<div class="rocket" id="rocket" aria-hidden="true"><i class="fire"></i><img src="img/rocket.svg" alt="" width="950" height="1202"></div>
-<main id="sky">
-  <section class="ground" id="ground" data-km="0"><h1>Scroll up</h1><p>This page starts at the bottom, like every rocket does.</p><button type="button" id="go">Launch</button><div class="cl c1"></div><div class="cl c2"></div></section>
-  <section class="st s0" data-km="2"><div class="tx"><h2>Clouds</h2><p class="far">Two kilometres up</p><p>They look soft. Inside it is cold, grey and bumpy.</p><p class="trip"><b data-km="2"></b></p></div></section><section class="st s1" data-km="11"><div class="tx"><h2>Airliners</h2><p class="far">Eleven kilometres</p><p>This is where the coffee trolley comes round. Outside it is about 50 below zero.</p><p class="trip"><b data-km="11"></b></p></div><div class="pic" aria-hidden="true"><svg viewBox="0 0 320 110"><path d="M12 62c0-14 20-20 60-20h150c30 0 62 0 84 18 8 7 2 12-8 12H60C28 72 12 72 12 62Z" fill="#fff"/><path d="M20 58 6 14h26l34 30Z" fill="#ff3d7f"/><path d="M130 62 96 104h30l74-42Z" fill="#d9ccff"/><g fill="#35165a"><circle cx="100" cy="55" r="4"/><circle cx="122" cy="55" r="4"/><circle cx="144" cy="55" r="4"/><circle cx="166" cy="55" r="4"/><circle cx="188" cy="55" r="4"/><circle cx="210" cy="55" r="4"/></g></svg></div></section><section class="st s2" data-km="39"><div class="tx"><h2>The balloon jump</h2><p class="far">Thirty-nine kilometres</p><p>In 2012 Felix Baumgartner rode a balloon this high, opened the door and stepped out.</p><p class="trip"><b data-km="39"></b></p></div><div class="pic" aria-hidden="true"><svg viewBox="0 0 200 300"><path d="M100 6c60 0 92 46 92 92 0 52-54 92-82 120H90C62 190 8 150 8 98 8 52 40 6 100 6Z" fill="#fff" opacity=".9"/><path d="M100 6c24 0 34 46 34 92 0 52-14 92-24 120H90c-10-28-24-68-24-120 0-46 10-92 34-92Z" fill="#ffb8d6"/><path d="M92 218v36M108 218v36" stroke="#fff" stroke-width="3"/><rect x="82" y="252" width="36" height="38" rx="14" fill="#ff3d7f"/></svg></div></section><section class="st s3 line" data-km="100"><div class="tx"><h2>The edge</h2><p class="far">One hundred kilometres</p><p>No line, no sign. People simply agreed that space starts here.</p><p class="trip"><b data-km="100"></b></p></div></section><section class="st s4" data-km="400"><div class="tx"><h2>The space station</h2><p class="far">Four hundred kilometres</p><p>Somebody is up here right now, going round the whole Earth every hour and a half.</p><p class="trip"><b data-km="400"></b></p></div><div class="pic" aria-hidden="true"><svg viewBox="0 0 360 170"><g fill="#7f8cff"><rect x="6" y="14" width="66" height="62"/><rect x="6" y="94" width="66" height="62"/><rect x="288" y="14" width="66" height="62"/><rect x="288" y="94" width="66" height="62"/></g><path d="M39 76v18M321 76v18M39 85h282" stroke="#fff" stroke-width="9"/><rect x="116" y="60" width="128" height="50" rx="22" fill="#fff"/><rect x="160" y="30" width="40" height="110" rx="18" fill="#e4dcff"/><circle cx="180" cy="85" r="11" fill="#35165a"/></svg></div></section><section class="st s5" data-km="35786"><div class="tx"><h2>TV satellites</h2><p class="far">Thirty-six thousand kilometres</p><p>They circle exactly as fast as the Earth turns, so your dish never has to move.</p><p class="trip"><b data-km="35786"></b></p></div><div class="pic" aria-hidden="true"><svg viewBox="0 0 320 140"><g fill="#7f8cff"><rect x="4" y="40" width="104" height="56"/><rect x="212" y="40" width="104" height="56"/></g><path d="M56 40v56M264 40v56M108 68h104" stroke="#fff" stroke-width="5"/><rect x="130" y="34" width="60" height="68" rx="8" fill="#ffd36b"/><path d="M136 102c0 34 48 34 48 0Z" fill="#fff"/></svg></div></section><section class="st s6" data-km="384400"><div class="tx"><h2>The Moon</h2><p class="far">Three hundred and eighty-four thousand kilometres</p><p>Twelve people have walked on it. The last of them left in 1972.</p><p class="trip"><b data-km="384400"></b></p></div><div class="pic" aria-hidden="true"><svg viewBox="0 0 300 300"><circle cx="150" cy="150" r="146" fill="#efe6ff"/><g fill="#cdbdf0"><circle cx="96" cy="92" r="30"/><circle cx="196" cy="72" r="16"/><circle cx="210" cy="170" r="42"/><circle cx="110" cy="206" r="22"/><circle cx="52" cy="160" r="13"/><circle cx="160" cy="252" r="14"/></g></svg></div></section><section class="st s7" data-km="55000000"><div class="tx"><h2>Mars</h2><p class="far">Fifty-five million kilometres, on a good day</p><p>Only robots so far. That distance is when both planets happen to be close.</p><p class="trip"><b data-km="55000000"></b></p></div><div class="pic" aria-hidden="true"><svg viewBox="0 0 300 300"><circle cx="150" cy="150" r="146" fill="#ff6a45"/><g fill="#d9432a"><path d="M10 118c60-30 100 22 160 0s80-20 122-6c4 18 5 34 3 52-50-20-90 26-140 14S60 176 6 176c-4-20-1-40 4-58Z"/><circle cx="196" cy="226" r="20"/></g><path d="M108 12c30-10 60-10 86 0-20 18-64 20-86 0Z" fill="#fff"/></svg></div></section><section class="st s8" data-km="1200000000"><div class="tx"><h2>Saturn</h2><p class="far">One point two billion kilometres</p><p>You can stop here. It gets very empty after this.</p><p class="trip"><b data-km="1200000000"></b></p></div><div class="pic" aria-hidden="true"><img src="img/planet.svg" alt="" width="501" height="360"></div></section>
-  <section class="end" data-km="1200000000"><h2>That's the end of the page</h2><p>The universe goes on. Your scroll bar doesn't.</p><button type="button" id="fall">Fall back to Earth</button><p class="by"><a href="https://github.com/Anjon771">Redesigned by Anjon</a></p></section>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap">
+  <a class="brand" href="#main"><img src="img/rocket.webp" alt="" width="712" height="900">Space</a>
+  <nav aria-label="Main"><a href="#make">The route</a><a href="#menu">Trips</a><a href="#about">Training</a><a href="#find">Launch day</a></nav>
+  <button id="open" type="button"></button>
+</div></header>
+<main id="main">
+<section class="hero" id="hero"><div class="stage">
+<div class="stars" aria-hidden="true"></div><div class="ring" aria-hidden="true"><img src="img/planet.webp" alt="" width="1100" height="791"></div>
+  <h1><span><i>Take the</i></span> <span><i>long way up</i></span></h1>
+  <div class="prod"><img src="img/rocket.webp" alt="A red rocket climbing with its engine on" width="712" height="900"></div>
+  <img class="cl" src="img/clouds.webp" alt="" width="1500" height="427">
+  <div class="say"><p>Window seat for everyone. It is mostly windows.</p><a class="btn" href="#menu">See the trips</a></div>
+</div></section>
+
+<section class="make" id="make"><div class="pin"><div class="wrap two">
+  <div class="show" aria-hidden="true"><svg viewBox="0 0 600 600"><path id="way" d="M90 510C260 520 120 330 270 330S330 150 500 110" fill="none" stroke="#fff" stroke-opacity=".28" stroke-width="5" stroke-dasharray="3 16" stroke-linecap="round"/><path id="went" d="M90 510C260 520 120 330 270 330S330 150 500 110" fill="none" stroke="#ff2f7e" stroke-width="7" stroke-linecap="round"/>
+<image id="s0" href="img/earth.webp" x="10" y="430" width="160" height="160"/><image id="s1" href="img/station.webp" x="60" y="300" width="110" height="110"/><image id="s2" href="img/moon.webp" x="290" y="300" width="130" height="130"/><image id="s3" href="img/planet.webp" x="385" y="10" width="230" height="166"/><g id="ship"><image href="img/rocket.webp" x="-46" y="-58" width="92" height="116"/></g></svg></div>
+  <div><h2>Four stops</h2><ol id="steps">
+    <li><h3>Lift off</h3><p>Eight loud minutes. Then nothing makes a sound.</p></li>
+    <li><h3>Breakfast at the station</h3><p>The toast floats. Catch it before the camera does.</p></li>
+    <li><h3>Once behind the Moon</h3><p>No signal for forty minutes. People like that part most.</p></li>
+    <li><h3>The planet with the rings</h3><p>You turn off the lights and everybody stops talking.</p></li>
+  </ol></div>
+</div></div></section>
+
+<section class="menu" id="menu"><div class="wrap"><h2 class="rise">Trips</h2><div id="filter" role="group" aria-label="Filter"></div><ul id="list"></ul></div></section>
+
+<section class="about" id="about"><div class="wrap two">
+  <div><h2 class="rise">Three days of training</h2><p class="rise">One day to sit in the chair that spins. One day to learn the buttons. One day to learn which button to leave alone.</p><p class="rise">If your stomach says no, you get your money back.</p></div>
+  <div class="pic2 rise"><img src="img/planet.webp" alt="A purple planet with thin rings" width="1100" height="791" loading="lazy"></div>
+</div></section>
+<section class="info" id="find"><div class="wrap two">
+  <div class="pic2 rise"><img src="img/rocket.webp" alt="A red rocket" width="712" height="900" loading="lazy"></div>
+  <div><h2 class="rise">Launch day is a Tuesday</h2><p class="rise">The weather is usually kind and the car park is empty. Come at six with one small bag.</p><p class="rise"><a class="btn" href="#menu">Choose a trip</a></p></div>
+</div></section>
 </main>
-<script src="script.js"></script>
+<footer>
+<p class="word" aria-hidden="true" style="font-size:min(33vw,540px)"><span style="--i:0">S</span><span style="--i:1">p</span><span style="--i:2">a</span><span style="--i:3">c</span><span style="--i:4">e</span></p><div class="wrap foot"><p>Please return your helmet.</p>
+  <p>This is a demo website. Prices and orders are examples.<br>Redesigned by <a href="https://github.com/Anjon771">Anjon</a></p>
+</div></footer>
+<dialog id="cart" aria-labelledby="ct"><h2 id="ct">Your trips</h2><ul id="rows"></ul>
+  <p class="total"><span>Total</span><span id="sum"></span></p>
+  <div class="acts"><button class="btn" id="pay" type="button">Book the trip</button><button id="shut" type="button">Close</button></div>
+  <p id="done" role="status"></p></dialog>
+<script src="data.js"></script>
+<script src="shop.js"></script>
+<script src="motion.js"></script>
 </body>
 </html>
